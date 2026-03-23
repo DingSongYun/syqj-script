@@ -1,0 +1,11 @@
+UCLASS(Abstract)
+class U${TM_FILENAME_BASE} : UHazeEffectEventHandler
+{
+	UFUNCTION(BlueprintOverride)
+	void Setup()
+	{$0
+	}
+
+	UFUNCTION(BlueprintEvent, Meta = (AutoCreateBPNode))
+	void Event() {}
+};

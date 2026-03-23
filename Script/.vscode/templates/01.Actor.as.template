@@ -1,0 +1,10 @@
+class A${TM_FILENAME_BASE} : AHazeActor
+{
+	UPROPERTY(DefaultComponent, RootComponent)
+	USceneComponent Root;$0
+
+	UFUNCTION(BlueprintOverride)
+	void BeginPlay()
+	{
+	}
+};

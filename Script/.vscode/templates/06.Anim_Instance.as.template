@@ -1,0 +1,17 @@
+class U${TM_FILENAME_BASE} : UHazeAnimInstanceBase
+{
+	UPROPERTY(BlueprintReadOnly, Category = "Animations")
+	FHazePlaySequenceData Mh;$0
+
+
+	UFUNCTION(BlueprintOverride)
+	void BlueprintInitializeAnimation()
+	{
+    }
+
+
+	UFUNCTION(BlueprintOverride)
+	void BlueprintUpdateAnimation(float DeltaTime)
+	{
+	}
+}

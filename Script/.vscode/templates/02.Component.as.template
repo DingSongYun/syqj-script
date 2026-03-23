@@ -1,0 +1,7 @@
+class U${TM_FILENAME_BASE} : UActorComponent
+{$0
+	UFUNCTION(BlueprintOverride)
+	void BeginPlay()
+	{
+	}
+};

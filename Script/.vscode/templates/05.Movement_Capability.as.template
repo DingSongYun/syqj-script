@@ -1,0 +1,63 @@
+class U${TM_FILENAME_BASE} : UHazePlayerCapability
+{
+	default CapabilityTags.Add(CapabilityTags::Movement);
+
+	default DebugCategory = n"Movement";
+
+	default TickGroup = EHazeTickGroup::ActionMovement;
+	default TickGroupOrder = 100;
+
+	UPlayerMovementComponent MoveComp;
+	USteppingMovementData Movement;
+
+	UFUNCTION(BlueprintOverride)
+	void Setup()
+	{
+		MoveComp = UPlayerMovementComponent::Get(Player);
+		Movement = MoveComp.SetupSteppingMovementData();$0
+	}
+
+	UFUNCTION(BlueprintOverride)
+	bool ShouldActivate() const
+	{
+		if (MoveComp.HasMovedThisFrame())
+			return false;
+		return true;
+	}
+
+	UFUNCTION(BlueprintOverride)
+	bool ShouldDeactivate() const
+	{
+		if (MoveComp.HasMovedThisFrame())
+			return true;
+		return false;
+	}
+
+	UFUNCTION(BlueprintOverride)
+	void OnActivated()
+	{
+	}
+
+	UFUNCTION(BlueprintOverride)
+	void OnDeactivated()
+	{
+	}
+
+	UFUNCTION(BlueprintOverride)
+	void TickActive(float DeltaTime)
+	{
+		if (MoveComp.PrepareMove(Movement))
+		{
+			if (HasControl())
+			{
+			}
+			else
+			{
+				// Follow the crumb trail on the remote side
+				Movement.ApplyCrumbSyncedGroundMovement();
+			}
+
+			MoveComp.ApplyMoveAndRequestLocomotion(Movement, n"Movement");
+		}
+	}
+};

@@ -1,0 +1,8 @@
+{
+	"recommendations": [
+		"hazelight.unreal-angelscript",
+		"hazelight.unreal-angelscript-clang-format",
+		"mjcrouch.perforce",
+		"usernamehw.errorlens"
+	]
+}

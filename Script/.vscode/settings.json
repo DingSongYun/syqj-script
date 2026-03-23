@@ -1,0 +1,141 @@
+{
+    "editor.quickSuggestions": {
+		"comments": false,
+		"strings": false,
+		"other": true
+	},
+    "editor.tabSize": 4,
+    "editor.detectIndentation": false,
+    "editor.insertSpaces": false,
+    "editor.autoClosingBrackets": "languageDefined",
+    "editor.formatOnSave": false,
+
+	"files.exclude": {
+		"Binds.Cache" : true,
+		"Binds.Cache.Headers": true,
+		"PrecompiledScript.Cache": true,
+	},
+
+	"UnrealAngelscript.correctFloatLiteralsWhenExpectingDoublePrecision": true,
+	"unreal-angelscript-clang-format.style": ".vscode/.clang-format",
+
+    "editor.semanticHighlighting.enabled": true,
+	"editor.tokenColorCustomizations": {
+		"[Default Dark+]": {
+			"textMateRules": [
+				{
+					"scope": "support.type.component.angelscript",
+					"settings": {
+						"foreground": "#4ec962"
+					}
+				},
+				{
+					"scope": "support.type.actor.angelscript",
+					"settings": {
+						"foreground": "#2eb0c9"
+					}
+				},
+				{
+					"scope": "variable.parameter.angelscript",
+					"settings": {
+						"foreground": "#ffe5d9"
+					}
+				},
+				{
+					"scope": "variable.other.local.angelscript",
+					"settings": {
+						"foreground": "#e8ffed"
+					}
+				},
+				{
+					"scope": "variable.other.global.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "variable.other.global.accessor.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "entity.name.function.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "keyword.code.angelscript.true",
+					"settings": {
+						"foreground": "#a4f0c6"
+					}
+				},
+				{
+					"scope": "keyword.code.angelscript.false",
+					"settings": {
+						"foreground": "#ce90b4"
+					}
+				},
+			],
+		},
+		"[Default Dark Modern]": {
+			"textMateRules": [
+				{
+					"scope": "support.type.component.angelscript",
+					"settings": {
+						"foreground": "#4ec962"
+					}
+				},
+				{
+					"scope": "support.type.actor.angelscript",
+					"settings": {
+						"foreground": "#2eb0c9"
+					}
+				},
+				{
+					"scope": "variable.parameter.angelscript",
+					"settings": {
+						"foreground": "#ffe5d9"
+					}
+				},
+				{
+					"scope": "variable.other.local.angelscript",
+					"settings": {
+						"foreground": "#e8ffed"
+					}
+				},
+				{
+					"scope": "variable.other.global.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "variable.other.global.accessor.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "entity.name.function.angelscript",
+					"settings": {
+						"foreground": "#b99cfe"
+					}
+				},
+				{
+					"scope": "keyword.code.angelscript.true",
+					"settings": {
+						"foreground": "#a4f0c6"
+					}
+				},
+				{
+					"scope": "keyword.code.angelscript.false",
+					"settings": {
+						"foreground": "#ce90b4"
+					}
+				},
+			]
+		}
+	}
+}
